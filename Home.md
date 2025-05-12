@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- 우리 사진 추가 -->
 ![logo](https://github.com/user-attachments/assets/fe1ef64b-ce09-45cc-8605-912419891aae)
 
 ## ✨ 프로젝트를 소개합니다! ✨
