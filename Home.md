@@ -1,0 +1,69 @@
+<div align="center">
+
+<!-- 우리 사진 추가 -->
+
+## ✨ 프로젝트를 소개합니다! ✨
+
+### 🎓 프로젝트 명
+
+<br />
+<br />
+
+### 📝 프로젝트 소개
+
+
+<br />
+<br />
+
+### 📅 프로젝트 기간
+
+2025.05.09 ~ 2025.05.23
+<br />
+<br />
+
+### 🛠️ 기술 스택 / 협업 툴
+
+| 분류          | 툴                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **언어**      | ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+| **개발 환경** | ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)                                                                                                                                                                                      |
+| **협업**      | ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) |
+| **디자인**      | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
+| **배포**      | ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
+
+## 🧑‍🤝‍🧑 팀을 소개합니다!
+
+[![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/A13C-1ed73873401a80e6864dd461a67f92b9?pvs=4)
+
+### 📍 팀명
+
+"A13C"
+
+## 🔥 팀 목표
+
+
+## 👥 팀원 소개  
+
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| 구성연 | 박정우 | 우영찬 | 정예빈 |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jungwoo0601) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yebin-jeong) |
+| [rn5184@naver.com](mailto:rn5184@naver.com) | [pjw1346799@naver.com](mailto:pjw1346799@naver.com) | [wooych4931@gmail.com](mailto:wooych4931@gmail.com) | [2022112390@dgu.ac.kr](mailto:2022112390@dgu.ac.kr) |
+|  |  |  |  |
+|  |  |  |  |
+
+
+## 데일리 스크럼
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|----|----|----|----|----|----|----|
+|    |    |    |    | 1 | 2 | 3 |
+| 4  | 5 | 6 | 7 | 8 | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 10 |
+| 11 | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [16](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 17 |
+| 18 | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [22](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [23](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 14 |
+| 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+
+## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
+</div>
+
+
