@@ -45,9 +45,11 @@
 ## 👥 팀원 소개  
 
 
-|  |  |  |  |
+
+
+| ![구성연](https://github.com/user-attachments/assets/0a7fffb8-8f77-4987-9ba4-de12b154ab66) | ![정우님](https://github.com/user-attachments/assets/0e5d277b-15a5-42c1-bb4e-221a21a32c6a) | ![영찬님](https://github.com/user-attachments/assets/4e205e59-c43a-4a11-ad4c-bef0451fd73b) |  |
 | --- | --- | --- | --- |
-| 구성연 | 박정우 | 우영찬 | 정예빈 |
+| **구성연** <br /> **팀장** | **박정우** <br /> **스크럼 마스터**  | 우영찬 | 정예빈 |
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jungwoo0601) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yebin-jeong) |
 | [rn5184@naver.com](mailto:rn5184@naver.com) | [pjw1346799@naver.com](mailto:pjw1346799@naver.com) | [wooych4931@gmail.com](mailto:wooych4931@gmail.com) | [2022112390@dgu.ac.kr](mailto:2022112390@dgu.ac.kr) |
 |  |  |  |  |
