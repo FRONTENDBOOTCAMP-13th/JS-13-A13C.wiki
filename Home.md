@@ -60,7 +60,7 @@
 |    |    |    |    | 1 | 2 | 3 |
 | 4  | 5 | 6 | 7 | 8 | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 10 |
 | 11 | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [16](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 17 |
-| 18 | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [22](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [23](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 14 |
+| 18 | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [22](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | [23](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/) | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 
 ## 자세한 데일리 스크럼 내용은 위 달력에서 날짜를 클릭하거나, 오른쪽 Pages에서 확인하세요!
