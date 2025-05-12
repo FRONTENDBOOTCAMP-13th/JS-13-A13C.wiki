@@ -4,4 +4,5 @@
 
 Team Member **구성연** | **박정우** | **우영찬** | **정예빈**
 
+ⓒ 2025. 넷플릭스 Co., Ltd. All rights reserved.
 </div>
