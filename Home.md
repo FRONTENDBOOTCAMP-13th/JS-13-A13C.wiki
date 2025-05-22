@@ -1,18 +1,30 @@
 <div align="center">
 
 ![logo](https://github.com/user-attachments/assets/fe1ef64b-ce09-45cc-8605-912419891aae)
+<br>
 
 ## ✨ 프로젝트를 소개합니다! ✨
+<br>
 
 ### 🎓 프로젝트 명
-
+A13C - 하나 빼기 게임
 <br />
 <br />
 
 ### 📝 프로젝트 소개
-
-
+본 프로젝트는 넷플릭스 예능 <데블스플랜: 데스룸>의 ‘하나 빼기’ 룰을 기반으로 제작된 실시간 전략 카드 게임입니다. <br>
+참가자들은 하나의 방에 모여 소통하며, 제한된 카드와 규칙 속에서 최후의 승자를 가리게 됩니다.
 <br />
+
+<br>
+
+### 🃏 게임 규칙
+- 각자 1에서 8까지의 숫자 카드 중 2장을 골라 제출합니다.
+- 제출된 카드 2장은 동시에 공개되며, 그 중 1장을 직접 선택해 사용합니다.
+- 중복을 제외하고 가장 낮은 숫자를 낸 플레이어가 카드 숫자만큼 점수를 얻습니다.
+- 사용된 카드는 제거되고, 사용되지 않은 카드는 다음 라운드까지 임시 보관 후 재사용 가능합니다.
+- 총 5라운드 동안 진행되며, 총점이 가장 높은 플레이어가 우승합니다.
+
 <br />
 
 ### 📅 프로젝트 기간
@@ -31,8 +43,11 @@
 | **디자인**      | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 | **배포**      | ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                                                                                                                                                                                                               |
 
+<br>
+<br>
 
 ## 🧑‍🤝‍🧑 팀을 소개합니다!
+
 
 [![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/A13C-1ed73873401a80e6864dd461a67f92b9?pvs=4)
 
@@ -56,7 +71,7 @@
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/koo-rogie) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jungwoo0601) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yujin0528) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yebin-jeong) |
 | [rn5184@naver.com](mailto:rn5184@naver.com) | [pjw1346799@naver.com](mailto:pjw1346799@naver.com) | [wooych4931@gmail.com](mailto:wooych4931@gmail.com) | [2022112390@dgu.ac.kr](mailto:2022112390@dgu.ac.kr) |
 | ISFP | ENTJ | ISFJ | ISTJ |
-| 갈등 없이 협력하며 멋진 결과 만들어가요! 다들 화이팅입니다! |  |  |  |
+| 갈등 없이 협력하며 멋진 결과 만들어가요! 다들 화이팅입니다! |  |  | 끝까지 노력해서 재밌는 게임 만들어 봅시다! |
 
 
 ## 데일리 스크럼
