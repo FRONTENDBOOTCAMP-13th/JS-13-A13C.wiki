@@ -83,7 +83,7 @@ A13C - 하나 빼기 게임
 |----|----|----|----|----|----|----|
 |    |    |    |    | 1 | 2 | 3 |
 | 4  | 5 | 6 | 7 | 8 | [9](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-09) | 10 |
-| 11 | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-12) | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-13) | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-14) | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-15) | [16](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-16) | 17 |
+| 11 | [12](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-12) | [13](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-13) | [14](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-14) | [15](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-15) | 16| 17 |
 | 18 | [19](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-19) | [20](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-20) | [21](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-21) | [22](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-22) | [23](https://github.com/FRONTENDBOOTCAMP-13th/JS-13-A13C/wiki/2025-05-23) | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 
